@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --background: #CFE9F6; /* Light Blue requested */
+  --foreground: #05161e; /* Very dark blue for maximum contrast */
+  --accent: #8FBFA8;     /* Seafoam requested */
+}
+
+.dark {
+  --background: #0a1921; /* Deep dark teal/blue */
+  --foreground: #CFE9F6; /* Light blue as text in dark mode */
+  --accent: #8FBFA8;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

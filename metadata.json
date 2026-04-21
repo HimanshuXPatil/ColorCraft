@@ -1,0 +1,5 @@
+{
+  "name": "Smart Color Palette Generator",
+  "description": "A full-stack application for image-based color extraction, live theme preview, and accessibility checking.",
+  "requestFramePermissions": []
+}
