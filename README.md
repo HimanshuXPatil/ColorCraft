@@ -82,11 +82,6 @@ npm run dev
 * Users can upload images to extract dominant colors
 * The interface allows quick copying and reuse of colors
 
----
-
-## 📸 Screenshots
-
-*(Add screenshots of your UI here for better presentation)*
 
 ---
 
@@ -103,8 +98,6 @@ npm run dev
 ## 🔮 Future Enhancements
 
 * Export palettes as images or PDF
-* Save favorite palettes
-* Dark/Light mode toggle
 * More advanced AI customization
 * Integration with design tools
 
@@ -127,8 +120,4 @@ This project is open-source and available under the MIT License.
 **Himanshu Patil**
 GitHub: https://github.com/HimanshuXPatil
 
----
 
-## ⭐ Show Your Support
-
-If you like this project, give it a ⭐ on GitHub!
